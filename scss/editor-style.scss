@@ -1,0 +1,116 @@
+@use "global" as g;
+
+/*!
+editor-style
+------------------------------
+*/
+* {
+    line-height: 2;
+    font-family: var(--font-family-base);
+}
+
+*:first-child {
+    margin-top: 0;
+}
+
+*:last-child {
+    margin-bottom: 0;
+}
+
+p {
+    font-size: 16px;
+}
+
+h1 {
+    font-size: 26px;
+}
+
+h2 {
+    font-size: 24px;
+}
+
+h3 {
+    font-size: 20px;
+}
+
+strong {
+    font-weight: bold;
+}
+
+ul,
+ol {
+    padding-left: 24px;
+}
+
+ul li {
+    list-style-type: disc;
+    margin-left: 24px;
+}
+
+ol li {
+    list-style-type: decimal;
+    margin-left: 24px;
+}
+
+a {
+    text-decoration: underline;
+}
+
+blockquote {
+    background-color: #f3f3f3;
+    padding: 16px;
+    color: #666;
+    border-radius: 12px;
+}
+
+blockquote p {
+    margin: 0;
+}
+
+//詳細ブロック
+details {
+    summary {
+        width: 400px;
+        cursor: pointer;
+        background-color: var(--color-bg-secondary);
+        padding: 16px;
+    }
+    p {
+        width: 400px;
+        padding: 16px;
+        background-color: var(--color-bg-primary);
+        color: var(--color-font-white);
+        margin: 0 !important;
+    }
+}
+
+//投稿内のボタン
+.wp-block-button__link {
+    text-decoration: none;
+    color: var(--color-font-white);
+    background-color: var(--color-bg-primary);
+    padding: 8px 24px;
+    font-family: var(--font-family-english);
+    width: 100%;
+    height: auto;
+
+    @media (any-hover: hover) {
+        &:hover {
+            background-color: var(--color-bg-white);
+            color: var(--color-bg-primary);
+            border: 1px solid var(--color-bg-primary);
+        }
+    }
+}
+
+//テーブル
+table {
+    tr:first-child td {
+        background-color: var(--color-bg-secondary);
+    }
+    tr:nth-child(n + 2) td {
+        background-color: var(--color-bg-primary);
+        color: var(--color-font-white);
+        border: 1px solid var(--color-bg-black);
+    }
+}

@@ -1,0 +1,30 @@
+@use "../../global" as g;
+
+/*!
+page > concept > concept
+------------------------------
+*/
+.concept-text {
+    font-size: 16px;
+    text-align: center;
+    line-height: 1.75;
+
+    @include g.mq() {
+        font-size: 20px;
+    }
+}
+
+.concept-text02 {
+    margin-top: 24px;
+    text-align: center;
+
+    @include g.mq() {
+        margin-top: 32px;
+    }
+
+    span {
+        @include g.mq() {
+            display: block;
+        }
+    }
+}

@@ -1,0 +1,143 @@
+/*!
+global > color
+------------------------------
+*/
+:root {
+  --color-bg-primary: #524433;
+  --color-bg-secondary: #efede9;
+  --color-bg-black: #000000;
+  --color-bg-white: #ffffff;
+  --color-border-black: #000000;
+  --color-border-white: #ffffff;
+  --color-font-primary: #524433;
+  --color-font-white: #ffffff;
+  --color-font-base: #000000;
+  --color-font-link: #4d97e6;
+  --color-font-link-hover: #2a7ac3;
+}
+
+/*!
+global > content-width
+------------------------------
+*/
+:root {
+  --width-content-s: 960px;
+  --width-content: 1080px;
+  --width-content-l: 1200px;
+}
+
+/*!
+global > font
+------------------------------
+*/
+:root {
+  --font-family-base: "Noto Sans JP", sans-serif;
+  --font-family-english: "Montserrat", sans-serif;
+}
+
+/*!
+editor-style
+------------------------------
+*/
+* {
+  line-height: 2;
+  font-family: var(--font-family-base);
+}
+
+*:first-child {
+  margin-top: 0;
+}
+
+*:last-child {
+  margin-bottom: 0;
+}
+
+p {
+  font-size: 16px;
+}
+
+h1 {
+  font-size: 26px;
+}
+
+h2 {
+  font-size: 24px;
+}
+
+h3 {
+  font-size: 20px;
+}
+
+strong {
+  font-weight: bold;
+}
+
+ul,
+ol {
+  padding-left: 24px;
+}
+
+ul li {
+  list-style-type: disc;
+  margin-left: 24px;
+}
+
+ol li {
+  list-style-type: decimal;
+  margin-left: 24px;
+}
+
+a {
+  text-decoration: underline;
+}
+
+blockquote {
+  background-color: #f3f3f3;
+  padding: 16px;
+  color: #666;
+  border-radius: 12px;
+}
+
+blockquote p {
+  margin: 0;
+}
+
+details summary {
+  width: 400px;
+  cursor: pointer;
+  background-color: var(--color-bg-secondary);
+  padding: 16px;
+}
+details p {
+  width: 400px;
+  padding: 16px;
+  background-color: var(--color-bg-primary);
+  color: var(--color-font-white);
+  margin: 0 !important;
+}
+
+.wp-block-button__link {
+  text-decoration: none;
+  color: var(--color-font-white);
+  background-color: var(--color-bg-primary);
+  padding: 8px 24px;
+  font-family: var(--font-family-english);
+  width: 100%;
+  height: auto;
+}
+@media (any-hover: hover) {
+  .wp-block-button__link:hover {
+    background-color: var(--color-bg-white);
+    color: var(--color-bg-primary);
+    border: 1px solid var(--color-bg-primary);
+  }
+}
+
+table tr:first-child td {
+  background-color: var(--color-bg-secondary);
+}
+table tr:nth-child(n+2) td {
+  background-color: var(--color-bg-primary);
+  color: var(--color-font-white);
+  border: 1px solid var(--color-bg-black);
+}
