@@ -10,25 +10,37 @@ page > shoplist > shoplist-search
 }
 
 .shoplist-search-form {
-    margin: 32px 0;
     display: flex;
+    flex-direction: column;
     gap: 16px;
+    padding-bottom: 32px;
+
+    @include g.mq() {
+        flex-direction: row;
+        margin: 32px 0;
+    }
 }
 
 .shoplist-search-form input {
+    width: 200px;
     padding: 4px 12px;
     border: none;
     box-shadow: 0 0 0 1px rgb(205, 205, 205) inset;
 }
 
 .shoplist-search-form select {
-    padding: 4px 20px;
+    padding: 4px 12px;
     border: none;
     box-shadow: 0 0 0 1px rgb(205, 205, 205) inset;
     width: 100px;
+
+    @include g.mq() {
+        padding: 4px 20px;
+    }
 }
 
 .shoplist-search-form-submit {
+    width: 100px;
     background-color: var(--color-bg-black);
     color: var(--color-font-white);
     font-weight: bold;
