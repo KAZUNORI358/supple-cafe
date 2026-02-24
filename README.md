@@ -4,7 +4,7 @@
 
 ## 概要
 
-Hello Mentor の課題でFigmaのデザインカンプをもとに、コーディング、WordPress化しました。
+Hello Mentor の課題でFigmaのデザインカンプをもとに、WordPress化しました。
 
 ## 制作期間
 
@@ -12,11 +12,11 @@ Hello Mentor の課題でFigmaのデザインカンプをもとに、コーデ�
 
 ## 公開URL
 
-URLが入ります
+[supple-cafe.kazunori-folio.com/](https://supple-cafe.kazunori-folio.com/)
 
 ## 概要
 
-コーポレートサイトです。  
+架空のカフェサイトです。  
 WordPressを用いて、メニュー、店舗情報、ブログをクライアントが更新できるようにしました。  
 店舗情報はキーワード、エリア検索が可能になっています。
 
@@ -66,6 +66,6 @@ MORISITA Corporation theme/
 
 ## コーディングルール
 
-- **命名規則**: FLOCSS (c-, p-, l- プレフィックスを使用)
+- **命名規則**: FLOCSS (c-,l- プレフィックスを使用)
 - **CSS**: Sass(SCSS) を使用
 - **PHP**: セキュリティのため、エスケープ処理を行う

@@ -48,12 +48,3 @@
 <!-- end pagination -->
 <!-- end blog -->
 <?php get_footer(); ?>
-
-<!-- <nav class="c-pagination">
-    <a href="index.html" class="c-pagination-item c-pagination-item--prev"><span class="u-visually-hidden">前のページ</span></a>
-    <a href="index.html" class="c-pagination-item">1<span class="u-visually-hidden">ページ目</span></a>
-    <span class="c-pagination-item is-pagination-active"><span class="u-visually-hidden">現在のページ：</span>2<span class="u-visually-hidden">ページ目</span></span>
-    <span class="c-pagination-item">…</span>
-    <a href="index.html" class="c-pagination-item">10<span class="u-visually-hidden">ページ目</span></a>
-    <a href="index.html" class="c-pagination-item c-pagination-item--next"><span class="u-visually-hidden">次のページ</span></a>
-</nav> -->
