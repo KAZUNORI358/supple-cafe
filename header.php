@@ -26,11 +26,14 @@
 <body <?php body_class(); ?>>
     <!-- header -->
     <header class="header">
-        <<?php echo is_front_page() ? 'h1' : 'div'; ?> class="header-logo">
+        <?php
+        $is_top = is_front_page() ? 'h1' : 'div'; ?>
+        <<?php echo esc_attr($is_top); ?> class="header-logo">
             <a href="<?php echo esc_url(home_url('/')); ?>">
-                <img src="<?php echo esc_url(get_template_directory_uri()); ?>/img/logo.svg" width="200" height="26" alt="supple" />
+                <img src="<?php echo esc_url(get_template_directory_uri()); ?>/img/logo.svg" width="200" height="26" alt="supple" loading="lazy" />
             </a>
-        </<?php echo is_front_page() ? 'h1' : 'div'; ?>>
+        </<?php echo esc_attr($is_top); ?>>
+
 
         <a href="<?php echo esc_url('https://www.google.com/'); ?>" class="header-onlineshop" target="_blank" rel="noopener noreferrer">online shop</a>
 
