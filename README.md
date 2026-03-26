@@ -4,7 +4,10 @@
 
 ## 概要
 
-Hello Mentor の課題でFigmaのデザインカンプをもとに、WordPress化しました。
+架空のカフェサイトです。  
+Hello Mentor の課題でFigmaのデザインカンプをもとに、WordPress化しました。  
+WordPressを用いて、メニュー、店舗情報、ブログをクライアントが更新できるようにしました。  
+店舗情報はキーワード、エリア検索が可能になっています。
 
 ## 制作期間
 
@@ -13,12 +16,6 @@ Hello Mentor の課題でFigmaのデザインカンプをもとに、WordPress�
 ## 公開URL
 
 [supple-cafe.kazunori-folio.com/](https://supple-cafe.kazunori-folio.com/)
-
-## 概要
-
-架空のカフェサイトです。  
-WordPressを用いて、メニュー、店舗情報、ブログをクライアントが更新できるようにしました。  
-店舗情報はキーワード、エリア検索が可能になっています。
 
 ## 開発環境のセットアップ
 
